@@ -16,55 +16,55 @@ import {
 import { PlusOutlined, EditOutlined, DeleteOutlined } from "@ant-design/icons";
 import dayjs from "dayjs";
 
-const GET_REWARDS = gql`
-    query GetRewards {
-        rewards {
-            id
-            date
-            status
-            type
-            reason
-            description
-            comments
-        }
-    }
-`;
+// const GET_REWARDS = gql`
+//     query GetRewards {
+//         rewards {
+//             id
+//             date
+//             status
+//             type
+//             reason
+//             description
+//             comments
+//         }
+//     }
+// `;
 
-const CREATE_REWARD = gql`
-    mutation CreateReward($input: CreateRewardInput!) {
-        createReward(input: $input) {
-            id
-            date
-            status
-            type
-            reason
-            description
-            comments
-        }
-    }
-`;
+// const CREATE_REWARD = gql`
+//     mutation CreateReward($input: CreateRewardInput!) {
+//         createReward(input: $input) {
+//             id
+//             date
+//             status
+//             type
+//             reason
+//             description
+//             comments
+//         }
+//     }
+// `;
 
-const DELETE_REWARD = gql`
-    mutation DeleteReward($id: Int!) {
-        deleteReward(id: $id) {
-            id
-        }
-    }
-`;
+// const DELETE_REWARD = gql`
+//     mutation DeleteReward($id: Int!) {
+//         deleteReward(id: $id) {
+//             id
+//         }
+//     }
+// `;
 
-const UPDATE_REWARD = gql`
-    mutation UpdateReward($id: Int!, $input: UpdateRewardInput!) {
-        updateReward(id: $id, input: $input) {
-            id
-            date
-            status
-            type
-            reason
-            description
-            comments
-        }
-    }
-`;
+// const UPDATE_REWARD = gql`
+//     mutation UpdateReward($id: Int!, $input: UpdateRewardInput!) {
+//         updateReward(id: $id, input: $input) {
+//             id
+//             date
+//             status
+//             type
+//             reason
+//             description
+//             comments
+//         }
+//     }
+// `;
 
 export default function RewardsTable() {
     const [isModalOpen, setIsModalOpen] = useState(false);
@@ -74,15 +74,15 @@ export default function RewardsTable() {
     const [loading, setLoading] = useState(false);
 
     // const { data, loading } = useQuery(GET_REWARDS);
-    const [createReward, { loading: creating }] = useMutation(CREATE_REWARD, {
-        refetchQueries: [{ query: GET_REWARDS }],
-    });
-    const [updateReward, { loading: updating }] = useMutation(UPDATE_REWARD, {
-        refetchQueries: [{ query: GET_REWARDS }],
-    });
-    const [deleteReward] = useMutation(DELETE_REWARD, {
-        refetchQueries: [{ query: GET_REWARDS }],
-    });
+    // const [createReward, { loading: creating }] = useMutation(CREATE_REWARD, {
+    //     refetchQueries: [{ query: GET_REWARDS }],
+    // });
+    // const [updateReward, { loading: updating }] = useMutation(UPDATE_REWARD, {
+    //     refetchQueries: [{ query: GET_REWARDS }],
+    // });
+    // const [deleteReward] = useMutation(DELETE_REWARD, {
+    //     refetchQueries: [{ query: GET_REWARDS }],
+    // });
 
     const openCreate = () => {
         setEditingReward(null);
