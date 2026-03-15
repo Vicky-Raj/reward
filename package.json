@@ -9,8 +9,19 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "@apollo/client": "^4.1.6",
+    "@apollo/server": "^5.4.0",
+    "@as-integrations/next": "^4.1.0",
+    "@prisma/client": "^5.22.0",
+    "antd": "^6.3.2",
+    "dayjs": "^1.11.20",
+    "graphql": "^16.13.1",
+    "graphql-tag": "^2.12.6",
+    "next": "13.5.11",
     "react": "^18",
-    "react-dom": "^18",
-    "next": "13.5.11"
+    "react-dom": "^18"
+  },
+  "devDependencies": {
+    "prisma": "^5.22.0"
   }
 }
